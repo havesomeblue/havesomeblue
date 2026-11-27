@@ -1,5 +1,3 @@
-dteam supporters dni, im iffy with wilbur supporters so iwcaution
+dteam supporters dni, im iffy with wilbur supporters so iwecaution
 
-+ i dont support wilbur. do not drag me into this
-
-#1 ghostbur fan i like bursonas 🤤 🤤🤤sootcest🤤
+#1 ghostbur fan i like bursonas 🤤 🤤
