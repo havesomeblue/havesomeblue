@@ -1,3 +1,3 @@
-dteam supporters dni, im iffy with wilbur supporters so iwecaution
+ccdteam supporters dni, im iffy with ccwilbur supporters so iwecaution
 
 biggest ghostbur fan. i like bursonas 🤤 🤤
